@@ -17,3 +17,18 @@
 
 ## Version 4
 Same as **Version 3** except the splitting of negative samples is done using StratifiedKFold from Numpy with K=3.
+
+# Tokenizer Versions
+
+## Version 1
+Base tokenizer with no added tokens.
+
+## Version 2
+Base tokenizer with two added tokens
+1. New line token (\n)
+1. Double space token (  )
+
+# Model Version
+
+## Version 1
+DeBERTA-V3 model with Mean pooling for classification
