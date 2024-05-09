@@ -1,22 +1,13 @@
 # Data Versions
 
-## Version 1
-1. First 512 tokens of a sequence with truncation and padding.
-1. Cleaning: Strip extra space from the end.
-
-## Version 2
-1. 512 sequence length with truncation and padding
-1. Cleaning:
-    * Replace new line character with space.
-    * Replace multiple spaces with a single space
-1. Sliding window technique: Divide long sequences into smaller max 512 length sequences.
-
-## Version 3
-**Version 2 properties** and additionally
-1. Negative sampling: Score 2, 3, 4 (negative) have a lot more samples than 1, 5, 6 (positive). So, we split the negative into 3 chunks **randomly** and for each chunk we add the positive samples. 
-
-## Version 4
-Same as **Version 3** except the splitting of negative samples is done using StratifiedKFold from Numpy with K=3.
+| Version | Data Source                 | Folds | Split Strategy       | Negative Sampling | Sliding Window | Max Length | Processing                                        
+| ------- | --------------------------- | ----- | -------------------- | ------------------ | --------------- | ----------- | ------------------------------------------------- |
+| 1       | Competition                 | 7     | StratefiedGroupKFold | No                 | No              | 512         | Strip extra space                                 |
+| 2       | Competition                 | 7     | StratefiedGroupKFold | No                 | Yes             | 512         | New line to space and multiple space to single space |
+| 3       | Competition                 | 7     | StratefiedGroupKFold | Yes                | Yes             | 512         | Same as 2                                         |
+| 4       | Competition                 | 5     | StratefiedKFold      | No                 | Yes             | 512         | Same as 2                                         |
+| 5       | Competition + Persuade 2.0 | 5     | StratefiedKFold      | No                 | Yes             | 512         | Same as 2                                         |
+| 6       | Competition + Persuade 2.0 | 5     | StratefiedKFold      | Yes                | Yes             | 512         | Same as 2                                         |
 
 # Tokenizer Versions
 
