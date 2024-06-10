@@ -1,7 +1,8 @@
 tldr; Effective (CV: 0.7212 -> 0.7224)
+[Commit](https://github.com/Shakleen/Kaggle-Automated-Essay-Scoring/commit/75106e3c1eeb8beeca5af8ff42b7337ab01177ca)
 
 ## Experiment
-Measure similarity between sentences of the same paragraph.
+Measure cohesion as similarity between sentences of the same paragraph.
 1. Pairwise: Between each pair of sentences.
 2. Dual: Between contiguous two sentences
 3. Triple: Between contiguous three sentences.
