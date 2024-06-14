@@ -49,7 +49,16 @@ Optimal set of hyperparameters
 * Weight Decay: 0.03224
 
 ### BigBird RoBERTa
+![bigbird-sweep-random](https://github.com/Shakleen/Kaggle-Automated-Essay-Scoring/assets/35681090/3f6888a1-a6b6-4abf-979c-bad9ac1a0f95)
+![image](https://github.com/Shakleen/Kaggle-Automated-Essay-Scoring/assets/35681090/a75ece74-27fb-4b97-8698-11eb15c1fd20)
 
+Optimal set of hyperparameters
+* Learning Rate: 0.00003715
+* Epochs: 5
+* Batch Size: 16
+* LR Scheduler: Cosine
+* Warmup ratio: 0.04982
+* Weight Decay: 0.05612
 
 ### LongFormer-4096
 
