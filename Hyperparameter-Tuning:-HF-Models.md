@@ -61,7 +61,16 @@ Optimal set of hyperparameters
 * Weight Decay: 0.05612
 
 ### LongFormer-4096
+![longformer-sweep-random](https://github.com/Shakleen/Kaggle-Automated-Essay-Scoring/assets/35681090/9792194f-91d8-4a1a-a66a-b3fd826c4180)
+![image](https://github.com/Shakleen/Kaggle-Automated-Essay-Scoring/assets/35681090/3f8e0b2b-7798-4518-9ade-f27356fc9430)
 
+Optimal set of hyperparameters
+* Learning Rate: 0.00007843
+* Epochs: 3
+* Batch Size: 32
+* LR Scheduler: Linear
+* Warmup ratio: 0.02276
+* Weight Decay: 0.05573
 
 ### Funnel-4096
 
